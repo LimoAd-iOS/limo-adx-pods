@@ -34,6 +34,13 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (void)nativeAdViewDidExpose:(LeadMoadNativeAd *)nativeAd;
 
+/**
+ 模板关闭。仅 template_id 为 4011–4015 时会触发。
+ 关闭转点击时不回调，广告继续留在页面上。
+ 宿主收到回调后自行把模板视图从列表移除。
+ */
+- (void)nativeAdViewWillClose:(LeadMoadNativeAd *)nativeAd;
+
 @end
 
 @interface LeadMoadNativeAd : NSObject
@@ -93,6 +100,16 @@ NS_ASSUME_NONNULL_BEGIN
 
 /// 检查广告是否可以展示
 - (BOOL)isReady;
+
+/// 服务端 template_id。4011–4015 由 SDK 渲染模板。
+@property (nonatomic, copy, readonly, nullable) NSString *templateId;
+
+/**
+ 按宽度生成 4011–4015 模板。
+ 高度按内容区比例：4011/4012 为 2.4:1，4013 为 1:1，4014/4015 为 0.9:1。
+ 视图内已绑定点击、曝光、摇一摇和关闭。其他模板编号返回 nil，继续自渲染。
+ */
+- (nullable UIView *)templateViewWithWidth:(CGFloat)width;
 
 @end
 

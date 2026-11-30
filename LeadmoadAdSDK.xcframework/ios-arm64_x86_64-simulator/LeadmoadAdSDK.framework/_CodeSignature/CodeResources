@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/LeadMoadAdPublicDefine.h</key>
 		<data>
-		fEg8tuiLAlRgT86AKTZsAF+jqN4=
+		vPDvq4QxGuQEM6wwkJZonqp5YwY=
 		</data>
 		<key>Headers/LeadMoadAdSDKConfiguration.h</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Headers/LeadMoadNativeAd.h</key>
 		<data>
-		B0O2jma/DgjWWjdQQ4fPDr2g3R0=
+		Un8TWIJ/KyYf6+YxOb10mgrA7DM=
 		</data>
 		<key>Headers/LeadMoadNativeMediaView.h</key>
 		<data>
@@ -38,7 +38,11 @@
 		</data>
 		<key>Headers/LeadMoadNativeObj.h</key>
 		<data>
-		En6nJE2IvfsCSA4Oslreb9upOKE=
+		clyiqDVJrRkgOaMWr0zdzEMqagA=
+		</data>
+		<key>Headers/LeadMoadNativeTemplateAd.h</key>
+		<data>
+		U8pmaokxOchhfXH6i2JJFS1AAoY=
 		</data>
 		<key>Headers/LeadMoadNativeView.h</key>
 		<data>
@@ -54,7 +58,7 @@
 		</data>
 		<key>Headers/LeadmoadAdSDK.h</key>
 		<data>
-		IsbiWVOYeon1aboGdAyCvFNoeCQ=
+		KQFQ+Z89B3oqf+REGVKkU3rcP5M=
 		</data>
 		<key>Info.plist</key>
 		<data>
@@ -82,7 +86,7 @@
 		</data>
 		<key>Leadmoad.bundle/ad_icon@3x.png</key>
 		<data>
-		5x6eNueb8ib5x56fkiCzcrdONx0=
+		c70T3NHeUeQoGgXRnTZGq554CPg=
 		</data>
 		<key>Leadmoad.bundle/ad_interstitial_adSign@3x.png</key>
 		<data>
@@ -230,7 +234,7 @@
 		</data>
 		<key>Leadmoad.bundle/lm_ad_logo_native.png</key>
 		<data>
-		9pyIF1MMLhnJ17SfJIzLo7O3b5M=
+		uSd9kFSxwFoV4lQMPwZJfaD4S/k=
 		</data>
 		<key>Leadmoad.bundle/lm_ad_mute@3x.png</key>
 		<data>
@@ -390,7 +394,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7LkE27w6K0FBuHtu68yJVDjVErlezl2kNqQMXvUNAC4=
+			fd92a8DLn4QgFwBnp3O/oQyQ1FHn3IUuBO9NLkgVAik=
 			</data>
 		</dict>
 		<key>Headers/LeadMoadAdSDKConfiguration.h</key>
@@ -425,7 +429,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			e/BvjIaXvXbHneVeb56u9H6z22DOQgYhKiTT8zFTyTg=
+			RpZQRDs8+UZnQogM8M/7yn7NNu1d/RTZ7IScNuKfoic=
 			</data>
 		</dict>
 		<key>Headers/LeadMoadNativeMediaView.h</key>
@@ -439,7 +443,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tQWeER98EaX4qVTi06auTkRo/mngOFvkKKBrISfDebU=
+			vfXF0ig0SY34Xcbu75blxsuMpdnl8+kQ10V71G5UL5I=
+			</data>
+		</dict>
+		<key>Headers/LeadMoadNativeTemplateAd.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			QYR9ZYIbQbfgV9iD7Ojyezs2NJunhhIghscc/iRuzks=
 			</data>
 		</dict>
 		<key>Headers/LeadMoadNativeView.h</key>
@@ -467,7 +478,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1pDmui1lVQGT523OexmFaTTY079ncZ6mVTjH3XyEMc8=
+			c/fLfIvD4VDINgKeg05m0+XkrakJ68Usn5GYhwqnuWM=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/Info.plist</key>
@@ -509,7 +520,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MZ2o/Wjia0QjPfNRoXYCvkz7MeZJ6u9irv7wzpiA9R4=
+			L2aU+bPiTSHspxhKOq2HxkEnLB4HcpyCkVFPTT1L0kA=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/ad_interstitial_adSign@3x.png</key>
@@ -768,7 +779,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hzd0v/+I0t8jbiZWkuUs+O3m0Rv00GvT3BkPsovk3+4=
+			4ETwgD8oYxwCOP0IZWI1DFDiqOtjb7eqZ1bsThn58qc=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/lm_ad_mute@3x.png</key>

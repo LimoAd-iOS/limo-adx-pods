@@ -144,6 +144,7 @@ typedef NS_ENUM(NSInteger, LMAdErrorCode) {
     LMAdImageErrorCodeAdTimeout = 1024, // 兜底图片准备失败
     LMAdErrorCodeMaterialLoadFailed = 3010, // load 前素材下载失败或参数不合法
     LMAdErrorCodeMaterialShowFailed = 3011, // 展示中素材加载异常（已用本地兜底）
+    LMAdErrorCodeUnknownTemplateId = 3012, // 只出模版时填充的 template_id 不是 4011–4015
     
 };
 
@@ -177,6 +178,8 @@ static inline NSString *LMAdErrorDescription(LMAdErrorCode code) {
             return @"广告素材下载失败或参数不合法";
         case LMAdErrorCodeMaterialShowFailed:
             return @"广告展示素材加载异常";
+        case LMAdErrorCodeUnknownTemplateId:
+            return @"未知模版ID";
         default: return @"未知错误";
     }
 }

@@ -19,6 +19,7 @@ FOUNDATION_EXPORT const unsigned char LeadmoadAdSDKVersionString[];
 #import <LeadmoadAdSDK/LeadMoadSplashAd.h>
 #import <LeadmoadAdSDK/LeadMoadInterstitialAd.h>
 #import <LeadmoadAdSDK/LeadMoadNativeAd.h>
+#import <LeadmoadAdSDK/LeadMoadNativeTemplateAd.h>
 #import <LeadmoadAdSDK/LeadMoadNativeView.h>
 #import <LeadmoadAdSDK/LeadMoadNativeObj.h>
 #import <LeadmoadAdSDK/LeadMoadNativeMediaView.h>

@@ -51,6 +51,16 @@ NS_ASSUME_NONNULL_BEGIN
  */
 @property(nonatomic,assign, readonly) BOOL isVideoAd;
 
+/**
+ 是否为模版信息流。服务端 template_id 为 4011–4015 时为 YES。
+ */
+@property (nonatomic, assign, readonly) BOOL isTemplateAd;
+
+/**
+ 当前广告位。加载时传入的 slotId。
+ */
+@property (nonatomic, copy, readonly, nullable) NSString *slotId;
+
 @property (nonatomic, copy, readonly) NSString * iconUrl;
 
 @property (nonatomic, copy, readonly) LeadMoadImageObj *imageObjc;
