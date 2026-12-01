@@ -5,13 +5,13 @@ Pod::Spec.new do |spec|
   spec.description  = <<-DESC
                     LeadMoad广告SDK提供了广告展示和管理功能 (Binary Distribution)
                    DESC
-  spec.homepage     = "https://gitee.com/leadmoad/leadmoad-adx-pods"
+  spec.homepage     = "https://github.com/LimoAd-iOS/limo-adx-pods"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
   spec.author       = { "yt" => "youzhadoubao2@gmail.com" }
   spec.platform     = :ios, "13.0"
   
   # For now, keeping git source but you should ensure the xcframework is available
-  spec.source       = { :git => "https://gitee.com/leadmoad/leadmoad-adx-pods.git", :tag => "#{spec.version}" }
+  spec.source       = { :git => "https://github.com/LimoAd-iOS/limo-adx-pods.git", :tag => "#{spec.version}" }
 
   # Point to the XCFramework
   spec.vendored_frameworks = "LeadmoadAdSDK.xcframework"
