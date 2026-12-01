@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/LeadMoadAdPublicDefine.h</key>
 		<data>
-		vPDvq4QxGuQEM6wwkJZonqp5YwY=
+		iLwfOZ5088gKagyB8L8YQGDLHbk=
 		</data>
 		<key>Headers/LeadMoadAdSDKConfiguration.h</key>
 		<data>
@@ -154,7 +154,7 @@
 		</data>
 		<key>Leadmoad.bundle/lmCQ_ad_logo.png</key>
 		<data>
-		rjdloSCeMeNALTZXsDzLvDyznVc=
+		GuM15oDPCuuvHzfTlPL98rljC7k=
 		</data>
 		<key>Leadmoad.bundle/lmCQ_ad_logo_bd.png</key>
 		<data>
@@ -234,7 +234,7 @@
 		</data>
 		<key>Leadmoad.bundle/lm_ad_logo_native.png</key>
 		<data>
-		uSd9kFSxwFoV4lQMPwZJfaD4S/k=
+		GuM15oDPCuuvHzfTlPL98rljC7k=
 		</data>
 		<key>Leadmoad.bundle/lm_ad_mute@3x.png</key>
 		<data>
@@ -298,7 +298,7 @@
 		</data>
 		<key>Leadmoad.bundle/lmcq_yq_ad_identifier.png</key>
 		<data>
-		eGqFfk4mR48dMjGczekxg/xgwuc=
+		GuM15oDPCuuvHzfTlPL98rljC7k=
 		</data>
 		<key>Leadmoad.bundle/lmcq_yq_btn_play.png</key>
 		<data>
@@ -348,10 +348,6 @@
 		<data>
 		dWUtbeAP5+14yU9Hn8SSi9kBRHA=
 		</data>
-		<key>Leadmoad.bundle/log_native_flink.png</key>
-		<data>
-		m3hkGZ3SoyMATKAJ5mgF/xt2SjU=
-		</data>
 		<key>Leadmoad.bundle/reward_surprise_dialog_header@3x.png</key>
 		<data>
 		6if374EP28wmeIG2oxkaExG9OGk=
@@ -394,7 +390,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fd92a8DLn4QgFwBnp3O/oQyQ1FHn3IUuBO9NLkgVAik=
+			3f2R9wpJEyYdNnp3cVQUQXnKueK8/RpYInQUZV68RKM=
 			</data>
 		</dict>
 		<key>Headers/LeadMoadAdSDKConfiguration.h</key>
@@ -639,7 +635,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tVRXfUow+14OtzvTAMXxuJD2nVysKYa3QcSBCykiP/8=
+			ARt5uuF4bb5nqPTUIgiCVVca+IuorwbUPrEFyohPcbA=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/lmCQ_ad_logo_bd.png</key>
@@ -779,7 +775,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			4ETwgD8oYxwCOP0IZWI1DFDiqOtjb7eqZ1bsThn58qc=
+			ARt5uuF4bb5nqPTUIgiCVVca+IuorwbUPrEFyohPcbA=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/lm_ad_mute@3x.png</key>
@@ -891,7 +887,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KxA818UouX1PCAexdsvxVg4P4Finnpg5Arzq98mH0yc=
+			ARt5uuF4bb5nqPTUIgiCVVca+IuorwbUPrEFyohPcbA=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/lmcq_yq_btn_play.png</key>
@@ -976,13 +972,6 @@
 			<key>hash2</key>
 			<data>
 			mmswKhLEFALF0+UMqeDPB0q3KFpD+lDnXc2jKglPY80=
-			</data>
-		</dict>
-		<key>Leadmoad.bundle/log_native_flink.png</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			A+8UvfMRrMHPQgR7a2niMd38/4422lHxpej6iEuzxm8=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/reward_surprise_dialog_header@3x.png</key>
