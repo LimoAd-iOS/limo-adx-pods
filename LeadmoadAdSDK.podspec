@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = "LeadmoadAdSDK"
-  spec.version      = "1.2.9"
+  spec.version      = "1.2.10"
   spec.summary      = "Leadmoad广告SDK (Binary)"
   spec.description  = <<-DESC
                     LeadMoad广告SDK提供了广告展示和管理功能 (Binary Distribution)

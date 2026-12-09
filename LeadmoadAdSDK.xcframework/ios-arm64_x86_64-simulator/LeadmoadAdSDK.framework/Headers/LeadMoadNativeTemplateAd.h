@@ -46,6 +46,13 @@ NS_ASSUME_NONNULL_BEGIN
  */
 - (nullable UIView *)templateViewWithWidth:(CGFloat)width;
 
+/**
+ 播放静音。须在 templateViewWithWidth: 返回之后调用。
+ 生成视图时先按服务端 is_mute 设置，未下发则静音；这次调用会覆盖该结果并保留。
+ 点进落地页时临时静音，返回后恢复这次传入的状态。
+ */
+- (void)setMuted:(BOOL)muted;
+
 - (void)winNotice:(NSInteger)price;
 - (void)lossNotice:(LeadMoadAdBidLossInfo *)info;
 - (BOOL)isReady;
