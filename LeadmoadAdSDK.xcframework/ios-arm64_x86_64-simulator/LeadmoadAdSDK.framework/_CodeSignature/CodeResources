@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/LeadMoadAdSDKConfiguration.h</key>
 		<data>
-		02qCFSyxgMWAIaV4HRj53je/tWY=
+		x7ujraKfM7Si+Ubb+qfJmc5FTEE=
 		</data>
 		<key>Headers/LeadMoadAdSDKManager.h</key>
 		<data>
@@ -62,7 +62,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		DhC3zZfYBXEKY2b+vQ3UXfrnfkQ=
+		CLtyte/gtegRKfLaotCEAB5lDW4=
+		</data>
+		<key>Leadmoad.bundle/Info.plist</key>
+		<data>
+		lGbPb6oZrRet+t9Hbi2aFoMIyko=
 		</data>
 		<key>Leadmoad.bundle/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -393,7 +397,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			k9rQFSKubdcTcA2JVc2SF3yNEq+bR/S4PfVOz5Ll+Sg=
+			ClvExrcBZW73w8PCDuR0sbHBC2l8oRp6zou4NnyI34s=
 			</data>
 		</dict>
 		<key>Headers/LeadMoadAdSDKManager.h</key>
@@ -471,6 +475,13 @@
 			<key>hash2</key>
 			<data>
 			c/fLfIvD4VDINgKeg05m0+XkrakJ68Usn5GYhwqnuWM=
+			</data>
+		</dict>
+		<key>Leadmoad.bundle/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			oqi5U4nJGz4fwRFY2OY7QdceVdt6VwhBAHzRF3D85qw=
 			</data>
 		</dict>
 		<key>Leadmoad.bundle/PrivacyInfo.xcprivacy</key>
