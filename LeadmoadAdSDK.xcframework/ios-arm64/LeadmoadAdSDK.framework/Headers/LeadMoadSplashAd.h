@@ -56,7 +56,7 @@ typedef NS_ENUM(NSInteger, LMSplashAdLandingPageType) {
 /// 返回广告的eCPM，单位：分
 @property (nonatomic, readonly) NSInteger eCPM;
 
-/// 竞价素材信息，字段对齐聚合 material：appName/appPackageName/url/title/desc/jump_url/logo/ imageUrl videoUrl landingPageUrl
+/// 竞价素材信息，字段对齐聚合 material：appName/appPackageName/url/title/desc/jump_url/logo/adId/ imageUrl videoUrl landingPageUrl
 @property (nonatomic, copy, readonly, nullable) NSDictionary *material;
 
 @property (nonatomic, strong, nullable) UIViewController *baseViewController;// 落地页设置

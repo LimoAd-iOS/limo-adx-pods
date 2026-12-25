@@ -57,7 +57,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign) NSInteger autoRefreshInterval;
 
 /**
- 是否显示关闭按钮。默认 NO。
+ 是否显示关闭按钮。默认 YES。加载成功后按该开关显示；设为 NO 则隐藏。
  */
 @property (nonatomic, assign) BOOL showCloseButton;
 

@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = "LeadmoadAdSDK"
-  spec.version      = "1.2.12"
+  spec.version      = "1.2.13"
   spec.summary      = "Leadmoad广告SDK (Binary)"
   spec.description  = <<-DESC
                     LeadMoad广告SDK提供了广告展示和管理功能 (Binary Distribution)
@@ -8,7 +8,7 @@ Pod::Spec.new do |spec|
   spec.homepage     = "https://github.com/LimoAd-iOS/limo-adx-pods"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
   spec.author       = { "yt" => "youzhadoubao2@gmail.com" }
-  spec.platform     = :ios, "13.0"
+  spec.platform     = :ios, "15.0"
   
   # For now, keeping git source but you should ensure the xcframework is available
   spec.source       = { :git => "https://github.com/LimoAd-iOS/limo-adx-pods.git", :tag => "#{spec.version}" }

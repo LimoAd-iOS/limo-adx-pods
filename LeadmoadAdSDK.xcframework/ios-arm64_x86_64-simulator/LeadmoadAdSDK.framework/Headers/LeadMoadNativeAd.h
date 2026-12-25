@@ -67,7 +67,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, assign, readonly) NSInteger eCPM;
 
-/// 竞价素材信息，字段对齐聚合 material：appName/appPackageName/url/title/desc/jump_url/logo
+/// 竞价素材信息，字段对齐聚合 material：appName/appPackageName/url/title/desc/jump_url/logo/adId
 @property (nonatomic, copy, readonly, nullable) NSDictionary *material;
 
 - (instancetype)initWithSlotId:(NSString *)slotId;
