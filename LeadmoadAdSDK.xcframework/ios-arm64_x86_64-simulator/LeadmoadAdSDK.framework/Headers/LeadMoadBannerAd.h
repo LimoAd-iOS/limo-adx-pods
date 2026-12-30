@@ -72,7 +72,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, assign, readonly) NSInteger eCPM;
 
 /**
- 初始化 Banner 广告，使用默认尺寸（宽=屏幕宽，高=50pt）。
+ 初始化 Banner 广告，使用默认尺寸（宽=当前窗口宽，高=50pt）。
  @param slotId  广告位 ID
  */
 - (instancetype)initWithSlotId:(NSString *)slotId;
@@ -82,7 +82,7 @@ NS_ASSUME_NONNULL_BEGIN
 /**
  初始化 Banner 广告，使用自定义尺寸。
  @param slotId  广告位 ID
- @param frame   Banner 尺寸与位置；传 CGRectZero 则使用默认尺寸（宽=屏幕宽，高=50pt）
+ @param frame   Banner 尺寸与位置；传 CGRectZero 则使用默认尺寸（宽=当前窗口宽，高=50pt）
  */
 - (instancetype)initWithSlotId:(NSString *)slotId frame:(CGRect)frame;
 
